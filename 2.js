@@ -5,3 +5,5 @@ const myFunction = () => {
 };
 
 myFunction();
+
+module.exports = myFunction;
