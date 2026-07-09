@@ -7,3 +7,5 @@ const myFunction = () => {
 myFunction();
 
 module.exports = myFunction;
+
+console.log("Hello, testing functionality!");
